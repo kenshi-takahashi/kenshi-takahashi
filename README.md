@@ -1,16 +1,32 @@
-## Hi there 👋
+# Zakhar Velikiy
 
-<!--
-**kenshi-takahashi/kenshi-takahashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**.NET Developer** · Vitebsk, Belarus
 
-Here are some ideas to get you started:
+C#/.NET developer with a Bachelor's degree in Software Engineering. Focused on backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://kenshi-takahashi.github.io/PortfolioSite/) · [Email](mailto:vialiki.zakhar@gmail.com)
+
+## Stack
+
+- **Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, REST API
+- **Databases:** SQL, PostgreSQL
+- **Frontend:** JavaScript, React
+- **Tools:** Git, GitHub, Docker
+
+## Projects
+
+**[ShopMate](https://github.com/kenshi-takahashi/ShopMate)** — personal shopping list management app. Uses Entity Framework Core for database access and runs in Docker.
+
+`C#` `.NET 9` `PostgreSQL` `Entity Framework Core` `Docker`
+
+**[OnlineShop](https://github.com/kenshi-takahashi/OnlineShop/tree/develop)** — team e-commerce project built during the MODSEN internship.
+
+`C#` `ASP.NET Core` `Entity Framework Core` `SQL`
+
+**[LibraryAPI](https://github.com/kenshi-takahashi/LibraryAPI/tree/dev)** — REST API built with Clean Architecture: Domain, Application, Infrastructure and WebAPI layers.
+
+`C#` `ASP.NET Core Web API` `Entity Framework Core`
+
+## Education
+
+BSc, Software Engineering — PSU, 2025
