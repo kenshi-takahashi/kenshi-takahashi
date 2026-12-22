@@ -4,7 +4,7 @@
 
 C#/.NET developer with a Bachelor's degree in Software Engineering. Focused on backend development.
 
-[Portfolio](https://kenshi-takahashi.github.io/PortfolioSite/) · [Email](mailto:vialiki.zakhar@gmail.com)
+[Portfolio](https://kenshi-takahashi.github.io/PortfolioSite/) · vialiki.zakhar@gmail.com
 
 ## Stack
 
